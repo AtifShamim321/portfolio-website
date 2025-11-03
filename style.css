@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-size: large;
+}
+#typed{
+  color: white;
+}
+body {
+  background-color: rgb(201, 234, 234);
+}
+header {
+  display: flex;
+  justify-content: right;
+  align-items: center;
+  background-color: rgb(138, 161, 204);
+  color: white;
+  flex-wrap: wrap;
+}
+#name {
+  padding-right: 50vw;
+  font-size: 20px;
+}
+a {
+  text-decoration: none;
+  margin: 23px;
+  color: white;
+  font-size: 18px;
+}
+a:hover {
+  text-decoration: underline;
+  font-style: italic;
+  color: rebeccapurple;
+  font-size: 19px;
+}
+.mainSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: black;
+  height: 400px;
+  width: 100vw;
+}
+#aboutMe {
+  text-align: center;
+  margin-bottom: 50px;
+  color: black;
+  font-size: 50px;
+}
+#proImage {
+  height: 300px;
+  width: 300px;
+  margin-left: 20px;
+  border-radius: 50%;
+  border: 2px solid black;
+}
+.aboutDeveloper {
+  margin: 25px;
+  margin-right: 25%;
+  margin-left: 10%;
+  font-size: 25px;
+  color: rebeccapurple;
+}
+#educationHeading {
+  text-align: center;
+  /* background-color: rgb(198, 213, 213); */
+  font-size: 35px;
+}
+.highSchoolEducation {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+#highSchool {
+  color: red;
+}
+
+#highSchoolImages {
+  /* border-radius: 50%; */
+  border: 2px solid black;
+}
+#intermediateSchoolImage {
+  /* border-radius: 50%; */
+  border: 2px solid black;
+}
+#universityEducation {
+  /* border-radius: 50%; */
+  border: 2px solid black;
+}
+.intermediateSchooling {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+#intermediateSchool {
+  color: red;
+}
+.graduation {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+#university {
+  color: red;
+}
+.skillsSection {
+  display: flex;
+  justify-content: space-around;
+  height: 40vh;
+  width: 80vw;
+  margin-left: 90px;
+}
+#skillHeading {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: larger;
+  font-size: 30px;
+}
+P {
+  text-align: center;
+}
+#element {
+  color: black;
+  margin-top: 60px;
+  font-size: 25px;
+}
+.secondSkillSection {
+  display: flex;
+  justify-content: space-around;
+  height: 40vh;
+  width: 80vw;
+  margin-left: 90px;
+}
+.skillsSection img {
+  border-radius: 50%;
+}
+.secondSkillSection img {
+  border-radius: 50%;
+}
+footer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 70px;
+  width: 100vw;
+  background-color: rgb(138, 161, 204);
+  color: aliceblue;
+}
+.projects {
+  height: 250px;
+  width: 100vw;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border: 2px solid white;
+  margin-bottom: 5px ;
+}
+
